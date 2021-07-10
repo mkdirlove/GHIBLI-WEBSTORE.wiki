@@ -1,0 +1,1 @@
+# All Rights Reserved - Ghibli Webstore 2021
