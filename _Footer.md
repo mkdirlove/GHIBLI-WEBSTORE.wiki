@@ -1,1 +1,1 @@
-# All Rights Reserved - Ghibli Webstore 2021
+[![Typing SVG](http://readme-typing-svg.herokuapp.com?color=FF6D6D&size=25&width=700&height=70&lines=This+website+is+developed+with+%3C3+by+Group+I.)](https://git.io/typing-svg)
