@@ -3,7 +3,7 @@
 Step 1 − Install sqlitebrowser in your machine using the following commands (In my case: I'm using Linux machine cause it's pre-installed).
 	
 	$sudo apt update
-     $sudo apt install sqlitebrowser
+    $sudo apt install sqlitebrowser
 
 Step 2 − Open your sqlitebrowser and create a new database file.
      
