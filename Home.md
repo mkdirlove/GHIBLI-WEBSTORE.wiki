@@ -1,4 +1,3 @@
-<img src="https://raw.githubusercontent.com/mkdirlove/GHIBLI-WEBSTORE/main/logo.gif" height="400px" width="900px">
 [![Typing SVG](http://readme-typing-svg.herokuapp.com?color=3CFF00&size=30&width=700&lines=INSTALLING+SQLITE+ON+WINDOWS)](https://git.io/typing-svg)
 
 Step 1 − Go to SQLite download page: https://www.sqlite.org/download.html and download precompiled binaries from Windows section.
