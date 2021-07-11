@@ -53,4 +53,4 @@ I used the checkout function on the code as an example.
             # Redirect to home page
             return redirect('/')
 
-That's all and now you have created your own database file and routing function that is connected on your database.
+That's all and now you have been created your own database file and routing function that is connected to your database.
