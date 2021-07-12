@@ -7,13 +7,25 @@ Step 1 − Install sqlitebrowser in your machine using the following commands (I
 
 Step 2 − Open your sqlitebrowser and create a new database file.
      
-<img src="https://raw.githubusercontent.com/mkdirlove/GHIBLI-WEBSTORE/main/wiki-img/create-db.gif">
+<img src="https://raw.githubusercontent.com/mkdirlove/GHIBLI-WEBSTORE/main/wiki-img/create-db.png">
 
-Step 3 − Create tables and columns.
+Step 3 − Create table.
 
-<img src="https://raw.githubusercontent.com/mkdirlove/GHIBLI-WEBSTORE/main/wiki-img/create-tb.gif">
+<img src="https://raw.githubusercontent.com/mkdirlove/GHIBLI-WEBSTORE/main/wiki-img/create-tb.png">
 
-Step 4 − Connecting Python Flask Framework to your database.
+Step 4 − Create columns.
+
+<img src="https://raw.githubusercontent.com/mkdirlove/GHIBLI-WEBSTORE/main/wiki-img/create-cln.png">
+
+Step 5 − Edit columns.
+
+<img src="https://raw.githubusercontent.com/mkdirlove/GHIBLI-WEBSTORE/main/wiki-img/edit-cln.png">
+
+Step 6 − Save database.
+
+<img src="https://raw.githubusercontent.com/mkdirlove/GHIBLI-WEBSTORE/main/wiki-img/save-db.png">
+
+Step 7 − Connecting Python Flask Framework to your database.
 
 You can connect it using the following lines of code.
 
@@ -34,7 +46,7 @@ You can connect it using the following lines of code.
         db = SQL ( "sqlite:///data.db" )
 
 
-Step 5 − Creating a routing function.
+Step 8 − Creating a routing function.
 
 I used the checkout function on the code as an example.
 
